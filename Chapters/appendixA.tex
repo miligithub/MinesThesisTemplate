@@ -1,32 +1,33 @@
-\chapter{Supplement Data}\label{appendix:1}
+\chapter{Supporting Information for the Example Manuscript}\label{app:example-si}
 
-Appendix material is information that is not
-essential to the text but that contributes to it.
+Appendices are included after the \verb|\appendix| declaration in the main file.
+Figures and tables in appendices should be numbered with appendix letters, such
+as Figure~\ref{fig:appendix-example} and Table~\ref{tab:appendix-example}.
 
-Appendices are used to include information such as the following:
+\section{Supplemental Figure}
 
-\begin{itemize}
-	\item Original data
-	\item Long quotations 
-	\item Supporting legal decisions or laws 
-	\item Computer codes and programs 
-	\item Lithologic and petrographic descriptions
-	\item Questionnaires 	
-	\item Forms and documents 
-	\item Permissions to use copyrighted material
-	\item Long tables
-\end{itemize}
-
-
-All Figuires and  Tables in an Appendix need to be labeled with a number \& a caption and need to be listed in either the List of Figures or List of Tables.
-
-You may include long appendices as electronic attachments to your thesis. In either instance, appendices are listed in the table of contents.
-
-\begin{figure}[h]
-	\centering
-	\includegraphics[width=\linewidth]{fig4}
-	\caption{Example Figure in Appendix~\ref{appendix:1}}
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.75\linewidth]{fig4}
+  \caption{Example appendix figure. In the compiled document, this should appear
+  as Figure A.1 and should be listed in the List of Figures.}
+  \label{fig:appendix-example}
 \end{figure}
 
+\section{Supplemental Table}
 
-\lipsum[5-9]
+\begin{table}[htbp]
+  \caption{Example appendix table. In the compiled document, this should appear
+  as Table A.1 and should be listed in the List of Tables.}
+  \label{tab:appendix-example}
+  \centering
+  \begin{tabular}{ll}
+    \toprule
+    Item & Notes \\
+    \midrule
+    Figure numbering & Uses appendix letter and figure number \\
+    Table numbering & Uses appendix letter and table number \\
+    Cross-references & Use \verb|\ref| or related LaTeX commands \\
+    \bottomrule
+  \end{tabular}
+\end{table}

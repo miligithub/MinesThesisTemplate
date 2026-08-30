@@ -1,151 +1,81 @@
-% Please compile the tex file by pdfLaTeX, 
-% it would handle the landscape pages correctly.
 \documentclass[12pt]{mines-thesis}
-% Font Size: 10-12 point type, change the value above
 
 %========================================
-%                              Set-up                              
+% Document Setup
 %========================================
-% Text will be double spaced or 1.5 spaced. 
-%\OnehalfSpacing 
 \DoubleSpacing
-% Set the indentation of each paragraph.
 \setlength{\parindent}{2em}
-% Set the lowest level to show in the table of contents
 \maxtocdepth{subsubsection}
-% Set the fully-justified or left-justified text
-%\textalignment{fully-justified}
-%\textalignment{left-justified}
 
 %========================================
-%                           Packages                             
+% Packages
 %========================================
-\usepackage{lipsum} % dummy text
-\usepackage{graphicx} % for images
-\usepackage{natbib} % for Chicago style references
-% hyperref is a package that frequently requires compiling twice 
-\usepackage{hyperref} % for \url and links
-\urlstyle{same} % use same font of url
-\hypersetup{hidelinks} % to remove the red border for hyperlinks
-\usepackage{pdflscape} % for landscape mode page
-\usepackage{everypage} % for landscape mode page numbering 
-\usepackage{longtable} % for really long tables
+\usepackage{lipsum}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{natbib}
+\usepackage{pdflscape}
+\usepackage{everypage}
+\usepackage{hyperref}
 
-% Place all chapter tex files in ``Chapters'' folder
-% Place all references bib files in ``References'' folder
-
-% Place all figures in ``Figures'' folder
-\graphicspath{{Figures/}} 
-% Or define several directories to be searched for figures.
-% \graphicspath{{Figures/}{../figures/}{C:/Users/me/Documents/project/figures/}}
-
+\urlstyle{same}
+\hypersetup{hidelinks}
+\graphicspath{{Figures/}}
 
 \begin{document}
+
 %========================================
-%                            Front Matter                              
+% Front Matter
 %========================================
-\autotitle %automatically change the title into upper cases and reshape it to an inverted pyramid
-%\title{Thesis title centered on the page vertically and horizontally, in all upper case letters and in an inverted pyramid shape. Math mode: $\frac{2^{15}}{\pi}$}
-% If you want to break the title by yourself, you must use ``\protect\\ ''.
-% For example,
-\title{
-	Thesis title centered on the page vertically and horizontally, \protect\\
-	in all upper case letters and in an inverted\protect\\
-	pyramid shape. 	Math mode: $\frac{2^{15}}{\pi}$
-}
-	
-\author{Student Name}  % this is your name exactly as you want it
-\year{2020}     % this is the year of defence
-\degree{Doctor of Philosophy}{Computer Science} %
-\advisor{Dr. Thesis Advisor}
-\coadvisor{Dr. Co-Advisor}  % comment out this line  if no co-advisor
-\department{Department of XXX}
-\departmenthead{Dr. Department Head}
-	
-	
-%==================Abstracts===============
-% 1. Are generally 200-300 words in length, 
-% 2. Consist of one to two paragraphs of information,
-% 3. Does not usually contain citations, 
-% 4. Do not repeat the thesis title, and
-% 5. Each paragraph should be indented.	
+\autotitle
+\title{Example Thesis or Dissertation Title}
+\author{Student Name}
+\year{2026}
+\degree{Doctor of Philosophy}{Program Name}
+\advisor{Advisor Name}
+% \coadvisor{Co-Advisor Name}
+\department{Department or Program Name}
+\departmenthead{Department Head Name}
+
 \begin{abstract}
-	The abstract is a concise, one to three sentence statement of the thesis problem, a brief description consisting of no more than a few sentences describing the research method or design, and a report of the major findings and conclusions.
-	%
-			
-	%
-	The abstract submitted online at the time of thesis submission should be the same as the abstract inside the thesis. ProQuest continues to publish print indexes that have maximum abstract lengths of 150 words for Masters and 350 words for PhDs. Abstracts exceeding these limits will be truncated in the print indexes so it may be wise to work within those word limits in most cases.
+This short abstract demonstrates the front matter structure used by the Mines
+thesis template. Replace it with a concise summary of the research problem,
+methods, principal results, and conclusions.
 \end{abstract}
 
-%%============Acknowledgements==============
-% Comment the section out if you don't need it 
-%\begin{acknowledgment}
-%	This optional page includes a paragraph or two acknowledging and thanking your
-%	advisor(s), committee members, funding sponsors, family members etc.
-%			
-%	Typically, if you acknowledge everyone here, you won’t have a dedication page.
-%	
-%	Below are dummy texts generated  by the \texttt{lipsum} package.
-%	\lipsum[3]
-%\end{acknowledgment}
+% Acknowledgments are optional.
+\begin{acknowledgment}
+This optional page can acknowledge advisors, committee members, collaborators,
+funding agencies, family, friends, and others who supported the work.
+\end{acknowledgment}
 
-%%==================Dedication===============
-% Comment the section out if you don't need it 
+% Dedication is optional. Comment this environment if it is not needed.
 \begin{dedication}
-	Dedication Page: A dedication page is optional and not frequently included in a thesis. However, occasionally the thesis writer wants to dedicate the document to a professional colleague, friend, or relative. A dedication typically expresses gratitude for someone's support. If a dedication page is included, it is placed at the end of the front matter section, following the acknowledgments. Typically, a dedication page has no title, it simply states, e.g., "For my father." Roman numeral page numbering continues on the dedication page.
-\end{dedication}	
-
+\begin{center}
+For those who helped make the work possible.
+\end{center}
+\end{dedication}
 
 \makefrontmatter
 
-
 %========================================
-%                              Main Body                              
+% Main Body
 %========================================
-%TODO Main Body
-	
-% You can separate the chapters to different files
-
 \include{Chapters/chapter1}
-\include{Chapters/chapter2}
-\include{Chapters/chapter3}
-\include{Chapters/chapter4}
-\include{Chapters/chapter5}
-\include{Chapters/chapter6}
+\include{Chapters/manuscript-chapter}
 
-% Or add chapters here
-\chapter{Last Last chapter}
-\lipsum[3]
-\section{Section}
-\lipsum[4]
-\subsection{SubSection} 
-\lipsum[4]
-\subsubsection{SubSubSection}
-\lipsum[4-5]
-	
 %========================================
-%                             Back Matter                               
+% References
 %========================================
-%%================Reference===============
-% You may:
-% 1. Add one reference section at the end of the thesis/dissertation, 
-% or 
-% 2. Add a reference section at the end of each chapter
-% Set the NAME of your bibliography file
-\bibliography{References/referenceAll.bib} 
-% Set the STYLE of your reference, you need to compile TWICE
-% entries are sorted alphabetically and labelled with numbers.
-%\bibliographystyle{plain}
-% Chicago style is an "author-date" style, so the citation in the text consists of the author(s) name and year of publication given wholly or partly in round brackets.
-\bibliographystyle{chicago}	 % Require natbib package
+\bibliographystyle{apalike}
+\bibliography{References/referenceAll}
 
-%%=================Appendix===============
-% The \appendix declaration changes the numbering of chapters 
-% to an alphabetic form and also changes the names of chapters 
-% from \chaptername (default  CHAPTER) to the value 
-% of \appendixname (default APPENDIX). 
-\appendix 
+%========================================
+% Appendices
+%========================================
+\appendix
 \include{Chapters/appendixA}
-\include{Chapters/appendixB}
 
 \end{document}
