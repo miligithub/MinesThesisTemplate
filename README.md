@@ -5,9 +5,8 @@ Mines. This repository modernizes the community Mines thesis template with a
 repeatable build workflow, clearer project structure, manuscript-style chapter
 examples, appendix/SI examples, and notes for local and Overleaf users.
 
-This is not an official Mines OGS template. Always compare your compiled PDF
-against the current Office of Graduate Studies formatting requirements before
-submission.
+Official Mines formatting guidance is available from the
+[Mines Thesis Writer's Guide](https://graduatestudies.mines.edu/thesis-writers-guide/).
 
 ## Quick Start
 
@@ -39,8 +38,7 @@ To use this template in Overleaf:
 3. Set `mines-thesis-template.tex` as the main file.
 4. Compile with pdfLaTeX.
 
-Overleaf is a convenient editor and compiler, but it does not remove the need
-to check the final PDF against current Mines OGS requirements.
+Overleaf is a convenient editor and compiler for the same LaTeX project files.
 
 ## Directory Structure
 
@@ -103,9 +101,9 @@ The example uses `natbib` and the widely available `apalike` bibliography style:
 You can replace the bibliography style if your department or advisor prefers a
 different citation format. Zotero can export a `.bib` file for use with BibTeX.
 
-## Formatting Checklist
+## Formatting Reference
 
-Before submission, verify at least:
+Common formatting items covered by Mines thesis and dissertation reviews:
 
 - title page information and title capitalization
 - copyright page
