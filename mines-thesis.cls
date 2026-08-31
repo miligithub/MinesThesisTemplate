@@ -349,13 +349,13 @@ mu$}\hfill
 {.1ex} % heading between title and text
 {\normalfont\normalsize\bfseries}}
 \renewcommand{\subsection}{\@startsection{subsection}
-{1} % level
+{2} % level
 {\z@} % indent from left margin
 {.1ex} % skip above heading
 {.1ex} % heading between title and text
 {\normalfont\normalsize\bfseries}}
 \renewcommand{\subsubsection}{\@startsection{subsubsection}
-{1} % level
+{3} % level
 {\z@} % indent from left margin
 {.1ex} % skip above heading
 {.1ex} % heading between title and text

@@ -1,49 +1,41 @@
-%========================================
-%                            Chapter                            
-%======================================== 
-\chapter{Introduction \protect\\ \NoCaseChange{This could be a subtitle}}
-%TODO subtitle
+\chapter{Introduction}\label{chap:introduction}
+
+\section{Motivation}
+
+This chapter demonstrates a traditional dissertation chapter. Use separate
+files for each chapter so the main file remains short and easy to maintain.
+LaTeX handles numbered sections, cross-references, citations, and lists of
+figures and tables. For example, Figure~\ref{fig:example-main} and
+Table~\ref{tab:example-main} are numbered within Chapter~\ref{chap:introduction}.
+
 \lipsum[2]
 
-%========================================
-%                            Section                             
-%======================================== 	 
-\section{First section}
-\lipsum[3]
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.75\linewidth]{fig1}
+  \caption{Example figure in the main dissertation text.}
+  \label{fig:example-main}
+\end{figure}
 
-%========================================
-%                            Section                             
-%======================================== 
-\section{Sencond  section}
-\lipsum[3]
-\subsection{First SubSection}
-\lipsum[3]
-\subsection{Second SubSection}
-\lipsum[3]
-whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile whieile 
+\section{Example Table}
 
-\newpage
+\begin{table}[htbp]
+  \caption{Example table using booktabs.}
+  \label{tab:example-main}
+  \centering
+  \begin{tabular}{ll}
+    \toprule
+    Element & Purpose \\
+    \midrule
+    Chapters & Main dissertation text \\
+    Appendices & Supporting information or supplemental material \\
+    References & Bibliography generated from a BibTeX file \\
+    \bottomrule
+  \end{tabular}
+\end{table}
 
-\subsubsection{Sub SubSection}
-\lipsum[3]	 
-	 
-%========================================
-%                            Section                             
-%======================================== 
-\section{Last section Math mode: $\frac{2^{15}}{\pi}$} 
-\lipsum[3]
-\section{Last section to test Citation} 
+\section{Citations}
 
-First paper~\cite{goossens1994latex} did something. Note that here we use \verb|~| to make sure the citation not go to the other line. 
-
-Lamport et al.~\cite{lamport1994latex} did something.
-
-Many papers~\cite{makuuchi2000progress,yassin1994latex} did something.
-
-
-All papers~\cite{makuuchi2000progress,yassin1994latex,
-	goossens1994latex,lamport1994latex} did something.
-
-Online link~\cite{onlineWindows} is about something.
-
-More papers: \cite{colu92}, \cite{goossens1994latex}, \cite{jame76}, \cite{colu92,phil99,gree00,smit54}
+This template uses BibTeX and natbib. Parenthetical citations can be written as
+\citep{goossens1994latex}; textual citations can be written as
+\citet{lamport1994latex}.
